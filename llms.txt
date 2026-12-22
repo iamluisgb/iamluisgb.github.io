@@ -9,6 +9,7 @@ Los briefings diarios y los informes especiales viven en https://luisgonzalezber
 - [Último briefing diario, texto completo (markdown)](https://luisgonzalezbernal.com/reports/latest.md): URL fija, siempre el briefing más reciente. Es la respuesta a «las noticias de IA de hoy»: portada, titulares con su descripción y sus fuentes, papers, Hacker News y el cierre «Why It Matters».
 - [Metadatos del último briefing (JSON)](https://luisgonzalezbernal.com/reports/latest.json): fecha, resumen, etiquetas, titulares con descripción y enlaces (fuente y hilo de Hacker News) y las URLs de la página HTML, el gemelo markdown y el audio.
 - [Índice de todos los informes (markdown)](https://luisgonzalezbernal.com/reports/sitemap.md): diarios por mes y especiales por serie.
+- [Índice JSON de los 240 informes](https://luisgonzalezbernal.com/reports/index.json): id, fecha, tipo, título, resumen, tags, titulares (o secciones de un especial) y URLs HTML/markdown/audio de cada informe. Una sola petición para filtrar o buscar por tema.
 - Un día concreto: `https://luisgonzalezbernal.com/reports/reports/ai-news-YYYY-MM-DD.md` (un diario por día desde 2026-05-15). La página HTML está en la misma ruta con `.html`; el audio en `https://luisgonzalezbernal.com/reports/audio/ai-news-YYYY-MM-DD.mp3` cuando el día lo trae.
 - Cada informe anuncia su gemelo markdown en el `<head>` (`<link rel="alternate" type="text/markdown">`). La home `/reports/` enlaza `latest.md`, `latest.json` y `sitemap.md`.
 
